@@ -1,0 +1,25 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml:17:1-56
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml:17:1-56
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml:17:1-56
+	package
+		ADDED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml:17:11-53
+		INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+		INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml:17:1-56
+uses-sdk
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+		ADDED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+		INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+		ADDED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
+		INJECTED from E:\Desktop\cjz_work_files\demo\camera-samples-main\camera-samples-main\Camera2Video\utils\src\main\AndroidManifest.xml
