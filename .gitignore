@@ -1,2 +1,5 @@
 utils/
 .vscode/
+/utils/build/
+/build/
+/.gradle/
